@@ -1,0 +1,33 @@
+{
+  "id": "lightweight-music-server",
+  "recipe": "lightweight-music-server-v1",
+  "version": "3.82.0.1",
+  "publisher": "Lu Yifei",
+  "help": "https://github.com/LuYifei-TOS-Apps/tos-lightweight-music-server#readme",
+  "official": "https://github.com/epoupon/lms",
+  "platforms": ["x86_64", "aarch64"],
+  "category": ["Utilities"],
+  "languages": {
+    "en-us": {
+      "name": "Lightweight Music Server",
+      "auth": "Emeric Poupon and Lightweight Music Server contributors",
+      "descript": "Scan and stream your NAS music collection from a local web player or an OpenSubsonic client.",
+      "important": "On a trusted network, open port 19253 and create the initial administrator account before adding your music library.",
+      "release_note": "Initial TOS package for Lightweight Music Server 3.82.0."
+    },
+    "zh-cn": {
+      "name": "Lightweight Music Server",
+      "auth": "Emeric Poupon 与 Lightweight Music Server 贡献者",
+      "descript": "扫描 NAS 中的音乐收藏，使用本地网页播放器或 OpenSubsonic 客户端播放。",
+      "important": "请先在可信网络访问 19253 端口并创建管理员，再添加音乐库。",
+      "release_note": "首次发布 Lightweight Music Server 3.82.0 的 TOS 安装包。"
+    },
+    "zh-hk": {
+      "name": "Lightweight Music Server",
+      "auth": "Emeric Poupon 與 Lightweight Music Server 貢獻者",
+      "descript": "掃描 NAS 中的音樂收藏，使用本機網頁播放器或 OpenSubsonic 客戶端播放。",
+      "important": "請先在可信網絡使用 19253 連接埠並建立管理員，再新增音樂庫。",
+      "release_note": "首次發佈 Lightweight Music Server 3.82.0 的 TOS 安裝套件。"
+    }
+  }
+}
